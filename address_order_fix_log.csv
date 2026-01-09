@@ -1,0 +1,97 @@
+2025-07-29 15:39:12,174 - INFO - Starting MFDA address field fix processing...
+2025-07-29 15:39:12,174 - INFO - Reading original MFDA_advisors.csv...
+2025-07-29 15:39:12,378 - INFO - Loaded 80827 records from original file
+2025-07-29 15:39:12,387 - INFO - Processing row 1/80827
+2025-07-29 15:39:12,435 - INFO - Processing row 1001/80827
+2025-07-29 15:39:12,485 - INFO - Processing row 2001/80827
+2025-07-29 15:39:12,533 - INFO - Processing row 3001/80827
+2025-07-29 15:39:12,581 - INFO - Processing row 4001/80827
+2025-07-29 15:39:12,631 - INFO - Processing row 5001/80827
+2025-07-29 15:39:12,679 - INFO - Processing row 6001/80827
+2025-07-29 15:39:12,735 - INFO - Processing row 7001/80827
+2025-07-29 15:39:12,790 - INFO - Processing row 8001/80827
+2025-07-29 15:39:12,840 - INFO - Processing row 9001/80827
+2025-07-29 15:39:12,892 - INFO - Processing row 10001/80827
+2025-07-29 15:39:12,945 - INFO - Processing row 11001/80827
+2025-07-29 15:39:12,995 - INFO - Processing row 12001/80827
+2025-07-29 15:39:13,044 - INFO - Processing row 13001/80827
+2025-07-29 15:39:13,095 - INFO - Processing row 14001/80827
+2025-07-29 15:39:13,143 - INFO - Processing row 15001/80827
+2025-07-29 15:39:13,191 - INFO - Processing row 16001/80827
+2025-07-29 15:39:13,237 - INFO - Processing row 17001/80827
+2025-07-29 15:39:13,283 - INFO - Processing row 18001/80827
+2025-07-29 15:39:13,328 - INFO - Processing row 19001/80827
+2025-07-29 15:39:13,372 - INFO - Processing row 20001/80827
+2025-07-29 15:39:13,424 - INFO - Processing row 21001/80827
+2025-07-29 15:39:13,475 - INFO - Processing row 22001/80827
+2025-07-29 15:39:13,524 - INFO - Processing row 23001/80827
+2025-07-29 15:39:13,575 - INFO - Processing row 24001/80827
+2025-07-29 15:39:13,625 - INFO - Processing row 25001/80827
+2025-07-29 15:39:13,676 - INFO - Processing row 26001/80827
+2025-07-29 15:39:13,726 - INFO - Processing row 27001/80827
+2025-07-29 15:39:13,775 - INFO - Processing row 28001/80827
+2025-07-29 15:39:13,819 - INFO - Processing row 29001/80827
+2025-07-29 15:39:13,862 - INFO - Processing row 30001/80827
+2025-07-29 15:39:13,909 - INFO - Processing row 31001/80827
+2025-07-29 15:39:13,955 - INFO - Processing row 32001/80827
+2025-07-29 15:39:14,001 - INFO - Processing row 33001/80827
+2025-07-29 15:39:14,046 - INFO - Processing row 34001/80827
+2025-07-29 15:39:14,091 - INFO - Processing row 35001/80827
+2025-07-29 15:39:14,138 - INFO - Processing row 36001/80827
+2025-07-29 15:39:14,181 - INFO - Processing row 37001/80827
+2025-07-29 15:39:14,223 - INFO - Processing row 38001/80827
+2025-07-29 15:39:14,266 - INFO - Processing row 39001/80827
+2025-07-29 15:39:14,310 - INFO - Processing row 40001/80827
+2025-07-29 15:39:14,353 - INFO - Processing row 41001/80827
+2025-07-29 15:39:14,397 - INFO - Processing row 42001/80827
+2025-07-29 15:39:14,440 - INFO - Processing row 43001/80827
+2025-07-29 15:39:14,485 - INFO - Processing row 44001/80827
+2025-07-29 15:39:14,527 - INFO - Processing row 45001/80827
+2025-07-29 15:39:14,573 - INFO - Processing row 46001/80827
+2025-07-29 15:39:14,617 - INFO - Processing row 47001/80827
+2025-07-29 15:39:14,659 - INFO - Processing row 48001/80827
+2025-07-29 15:39:14,704 - INFO - Processing row 49001/80827
+2025-07-29 15:39:14,745 - INFO - Processing row 50001/80827
+2025-07-29 15:39:14,790 - INFO - Processing row 51001/80827
+2025-07-29 15:39:14,835 - INFO - Processing row 52001/80827
+2025-07-29 15:39:14,881 - INFO - Processing row 53001/80827
+2025-07-29 15:39:14,925 - INFO - Processing row 54001/80827
+2025-07-29 15:39:14,971 - INFO - Processing row 55001/80827
+2025-07-29 15:39:15,014 - INFO - Processing row 56001/80827
+2025-07-29 15:39:15,061 - INFO - Processing row 57001/80827
+2025-07-29 15:39:15,106 - INFO - Processing row 58001/80827
+2025-07-29 15:39:15,149 - INFO - Processing row 59001/80827
+2025-07-29 15:39:15,195 - INFO - Processing row 60001/80827
+2025-07-29 15:39:15,240 - INFO - Processing row 61001/80827
+2025-07-29 15:39:15,285 - INFO - Processing row 62001/80827
+2025-07-29 15:39:15,326 - INFO - Processing row 63001/80827
+2025-07-29 15:39:15,370 - INFO - Processing row 64001/80827
+2025-07-29 15:39:15,412 - INFO - Processing row 65001/80827
+2025-07-29 15:39:15,456 - INFO - Processing row 66001/80827
+2025-07-29 15:39:15,501 - INFO - Processing row 67001/80827
+2025-07-29 15:39:15,543 - INFO - Processing row 68001/80827
+2025-07-29 15:39:15,587 - INFO - Processing row 69001/80827
+2025-07-29 15:39:15,630 - INFO - Processing row 70001/80827
+2025-07-29 15:39:15,675 - INFO - Processing row 71001/80827
+2025-07-29 15:39:15,720 - INFO - Processing row 72001/80827
+2025-07-29 15:39:15,763 - INFO - Processing row 73001/80827
+2025-07-29 15:39:15,809 - INFO - Processing row 74001/80827
+2025-07-29 15:39:15,853 - INFO - Processing row 75001/80827
+2025-07-29 15:39:15,895 - INFO - Processing row 76001/80827
+2025-07-29 15:39:15,940 - INFO - Processing row 77001/80827
+2025-07-29 15:39:15,986 - INFO - Processing row 78001/80827
+2025-07-29 15:39:16,031 - INFO - Processing row 79001/80827
+2025-07-29 15:39:16,075 - INFO - Processing row 80001/80827
+2025-07-29 15:39:16,202 - INFO - Fixing Address1/Address2 order issues...
+2025-07-29 15:39:16,886 - INFO - Made 0 Address1/Address2 fixes
+2025-07-29 15:39:17,236 - INFO - Saved 80827 records to MFDA_advisors_contactdb_cad_address_fixed.csv
+2025-07-29 15:39:17,245 - INFO - No validation issues found!
+2025-07-29 15:39:17,245 - INFO - 
+=== PROCESSING SUMMARY ===
+2025-07-29 15:39:17,246 - INFO - Total records processed: 80827
+2025-07-29 15:39:17,246 - INFO - Address fixes made: 0
+2025-07-29 15:39:17,262 - INFO - Records with addresses: 80827
+2025-07-29 15:39:17,279 - INFO - Records with cities: 80827
+2025-07-29 15:39:17,298 - INFO - Records with postal codes: 80816
+2025-07-29 15:39:17,298 - INFO - Remaining validation issues: 0
+2025-07-29 15:39:17,317 - INFO - Processing completed successfully!
